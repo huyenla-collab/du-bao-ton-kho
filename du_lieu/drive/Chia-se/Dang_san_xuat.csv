@@ -1,0 +1,315 @@
+﻿Lúc xuất,Order ID,Brand,SKU,Số cái,Ngày về kho,Cách tính ngày,Phương thức,Mã FBA,Tổng PO Data,Tổng file,Ghi chú
+2027-01-02 10:36,GTEN002,gametwist,WITT550,300,2027-02-07,PO Data: Confirm Ship out 08/01 + 30 ngày (Express Sea),Express Sea,,1400,1400,
+2027-01-02 10:36,GTEN002,gametwist,WITT551,300,2027-02-07,PO Data: Confirm Ship out 08/01 + 30 ngày (Express Sea),Express Sea,,1400,1400,
+2027-01-02 10:36,GTEN002,gametwist,WITT552,300,2027-02-07,PO Data: Confirm Ship out 08/01 + 30 ngày (Express Sea),Express Sea,,1400,1400,
+2027-01-02 10:36,GTEN002,gametwist,WITT553,500,2027-02-07,PO Data: Confirm Ship out 08/01 + 30 ngày (Express Sea),Express Sea,,1400,1400,
+2027-01-02 10:36,GTEN003,wittspot,WITT554,300,,Chưa có ngày ship trên PO Data,Express Sea,,900,900,
+2027-01-02 10:36,GTEN003,wittspot,WITT555,300,,Chưa có ngày ship trên PO Data,Express Sea,,900,900,
+2027-01-02 10:36,GTEN003,wittspot,WITT556,300,,Chưa có ngày ship trên PO Data,Express Sea,,900,900,
+2027-01-02 10:36,GTEN004,wittspot,WITT550,500,,Chưa có ngày ship trên PO Data,Express Sea,,3500,3500,
+2027-01-02 10:36,GTEN004,wittspot,WITT551,500,,Chưa có ngày ship trên PO Data,Express Sea,,3500,3500,
+2027-01-02 10:36,GTEN004,wittspot,WITT552,500,,Chưa có ngày ship trên PO Data,Express Sea,,3500,3500,
+2027-01-02 10:36,GTEN004,wittspot,WITT553,500,,Chưa có ngày ship trên PO Data,Express Sea,,3500,3500,
+2027-01-02 10:36,GTEN004,wittspot,WITT554,500,,Chưa có ngày ship trên PO Data,Express Sea,,3500,3500,
+2027-01-02 10:36,GTEN004,wittspot,WITT555,500,,Chưa có ngày ship trên PO Data,Express Sea,,3500,3500,
+2027-01-02 10:36,GTEN004,wittspot,WITT556,500,,Chưa có ngày ship trên PO Data,Express Sea,,3500,3500,
+2027-01-02 10:36,GTJYF002,gametwist,GT03,1000,2027-02-21,PO Data: Expect Shipout 22/01 + 30 ngày (Express Sea),Express Sea,,1000,1000,
+2027-01-02 10:36,GTYHD007,gametwist,GT01,3024,,Chưa có ngày ship trên PO Data,Slow sea,,3024,3024,
+2027-01-02 10:36,REBBN002_01,solerebel,REB007,500,,Chưa có Shipping method trên PO Data và file order,,,0,1600,
+2027-01-02 10:36,REBBN002_01,solerebel,REB017,300,,Chưa có Shipping method trên PO Data và file order,,,0,1600,
+2027-01-02 10:36,REBBN002_01,solerebel,REB018,300,,Chưa có Shipping method trên PO Data và file order,,,0,1600,
+2027-01-02 10:36,REBBN002_01,solerebel,REB020,500,,Chưa có Shipping method trên PO Data và file order,,,0,1600,
+2027-01-02 10:36,REBBN002_02,solerebel,REB013,300,,Chưa có Shipping method trên PO Data và file order,,,0,900,
+2027-01-02 10:36,REBBN002_02,solerebel,REB015,300,,Chưa có Shipping method trên PO Data và file order,,,0,900,
+2027-01-02 10:36,REBBN002_02,solerebel,REB037,300,,Chưa có Shipping method trên PO Data và file order,,,0,900,
+2027-01-02 10:36,REBBN003,solerebel,REB008,300,,Chưa có ngày ship trên PO Data,,,600,600,
+2027-01-02 10:36,REBBN003,solerebel,REB045,300,,Chưa có ngày ship trên PO Data,,,600,600,
+2027-01-02 10:36,REBCM003,solerebel,REB268,300,,Chưa có Shipping method trên PO Data và file order,,,300,300,
+2027-01-02 10:36,REBCM004,solerebel,REB047,300,,Chưa có ngày ship trên PO Data,,,1200,1200,
+2027-01-02 10:36,REBCM004,solerebel,REB051,300,,Chưa có ngày ship trên PO Data,,,1200,1200,
+2027-01-02 10:36,REBCM004,solerebel,REB062,300,,Chưa có ngày ship trên PO Data,,,1200,1200,
+2027-01-02 10:36,REBCM004,solerebel,REB063,300,,Chưa có ngày ship trên PO Data,,,1200,1200,
+2027-01-02 10:36,REBHF003_01,solerebel,REB108,300,,Chưa có Shipping method trên PO Data và file order,,,300,300,
+2027-01-02 10:36,REBHF003_02,solerebel,REB105,300,,Chưa có Shipping method trên PO Data và file order,,,600,600,
+2027-01-02 10:36,REBHF003_02,solerebel,REB212,300,,Chưa có Shipping method trên PO Data và file order,,,600,600,
+2027-01-02 10:36,REBHF004,solerebel,REB100,300,,Chưa có Shipping method trên PO Data và file order,,,1100,1100,
+2027-01-02 10:36,REBHF004,solerebel,REB120,300,,Chưa có Shipping method trên PO Data và file order,,,1100,1100,
+2027-01-02 10:36,REBHF004,solerebel,REB304,300,,Chưa có Shipping method trên PO Data và file order,,,1100,1100,
+2027-01-02 10:36,REBHF004,solerebel,REB310,200,,Chưa có Shipping method trên PO Data và file order,,,1100,1100,
+2027-01-02 10:36,REBHF005,solerebel,REB118,300,,Chưa có ngày ship trên PO Data,,,900,900,
+2027-01-02 10:36,REBHF005,solerebel,REB125,300,,Chưa có ngày ship trên PO Data,,,900,900,
+2027-01-02 10:36,REBHF005,solerebel,REB252,300,,Chưa có ngày ship trên PO Data,,,900,900,
+2027-01-02 10:36,REBKT002,solerebel,REB141,300,,Chưa có Shipping method trên PO Data và file order,,,2400,2400,
+2027-01-02 10:36,REBKT002,solerebel,REB162,300,,Chưa có Shipping method trên PO Data và file order,,,2400,2400,
+2027-01-02 10:36,REBKT002,solerebel,REB165,300,,Chưa có Shipping method trên PO Data và file order,,,2400,2400,
+2027-01-02 10:36,REBKT002,solerebel,REB169,300,,Chưa có Shipping method trên PO Data và file order,,,2400,2400,
+2027-01-02 10:36,REBKT002,solerebel,REB170,300,,Chưa có Shipping method trên PO Data và file order,,,2400,2400,
+2027-01-02 10:36,REBKT002,solerebel,REB177,300,,Chưa có Shipping method trên PO Data và file order,,,2400,2400,
+2027-01-02 10:36,REBKT002,solerebel,REB181,300,,Chưa có Shipping method trên PO Data và file order,,,2400,2400,
+2027-01-02 10:36,REBKT002,solerebel,REB241,300,,Chưa có Shipping method trên PO Data và file order,,,2400,2400,
+2027-01-02 10:36,REBTX001,solerebel,REB187,300,,Chưa có Shipping method trên PO Data và file order,,,1200,1200,
+2027-01-02 10:36,REBTX001,solerebel,REB206,300,,Chưa có Shipping method trên PO Data và file order,,,1200,1200,
+2027-01-02 10:36,REBTX001,solerebel,REB207,300,,Chưa có Shipping method trên PO Data và file order,,,1200,1200,
+2027-01-02 10:36,REBTX001,solerebel,REB243,300,,Chưa có Shipping method trên PO Data và file order,,,1200,1200,
+2027-01-02 10:36,REBXH003_01,solerebel,REB071,300,,Chưa có Shipping method trên PO Data và file order,,,1100,1100,
+2027-01-02 10:36,REBXH003_01,solerebel,REB265,400,,Chưa có Shipping method trên PO Data và file order,,,1100,1100,
+2027-01-02 10:36,REBXH003_01,solerebel,REB267,400,,Chưa có Shipping method trên PO Data và file order,,,1100,1100,
+2027-01-02 10:36,REBXH003_02,solerebel,REB198,500,,Chưa có Shipping method trên PO Data và file order,,,500,500,
+2027-01-02 10:36,REBXH004,solerebel,REB001,300,,Chưa có Shipping method trên PO Data và file order,,,4400,4400,
+2027-01-02 10:36,REBXH004,solerebel,REB069,300,,Chưa có Shipping method trên PO Data và file order,,,4400,4400,
+2027-01-02 10:36,REBXH004,solerebel,REB082,300,,Chưa có Shipping method trên PO Data và file order,,,4400,4400,
+2027-01-02 10:36,REBXH004,solerebel,REB090,300,,Chưa có Shipping method trên PO Data và file order,,,4400,4400,
+2027-01-02 10:36,REBXH004,solerebel,REB094,300,,Chưa có Shipping method trên PO Data và file order,,,4400,4400,
+2027-01-02 10:36,REBXH004,solerebel,REB136,300,,Chưa có Shipping method trên PO Data và file order,,,4400,4400,
+2027-01-02 10:36,REBXH004,solerebel,REB158,200,,Chưa có Shipping method trên PO Data và file order,,,4400,4400,
+2027-01-02 10:36,REBXH004,solerebel,REB167,300,,Chưa có Shipping method trên PO Data và file order,,,4400,4400,
+2027-01-02 10:36,REBXH004,solerebel,REB189,300,,Chưa có Shipping method trên PO Data và file order,,,4400,4400,
+2027-01-02 10:36,REBXH004,solerebel,REB228,300,,Chưa có Shipping method trên PO Data và file order,,,4400,4400,
+2027-01-02 10:36,REBXH004,solerebel,REB247,300,,Chưa có Shipping method trên PO Data và file order,,,4400,4400,
+2027-01-02 10:36,REBXH004,solerebel,REB248,300,,Chưa có Shipping method trên PO Data và file order,,,4400,4400,
+2027-01-02 10:36,REBXH004,solerebel,REB251,300,,Chưa có Shipping method trên PO Data và file order,,,4400,4400,
+2027-01-02 10:36,REBXH004,solerebel,REB273,300,,Chưa có Shipping method trên PO Data và file order,,,4400,4400,
+2027-01-02 10:36,REBXH004,solerebel,REB275,300,,Chưa có Shipping method trên PO Data và file order,,,4400,4400,
+2027-01-02 10:36,REBXH005,solerebel,REB003,300,,Chưa có ngày ship trên PO Data,,,3400,3400,
+2027-01-02 10:36,REBXH005,solerebel,REB080,300,,Chưa có ngày ship trên PO Data,,,3400,3400,
+2027-01-02 10:36,REBXH005,solerebel,REB134,300,,Chưa có ngày ship trên PO Data,,,3400,3400,
+2027-01-02 10:36,REBXH005,solerebel,REB168,300,,Chưa có ngày ship trên PO Data,,,3400,3400,
+2027-01-02 10:36,REBXH005,solerebel,REB172,300,,Chưa có ngày ship trên PO Data,,,3400,3400,
+2027-01-02 10:36,REBXH005,solerebel,REB227,300,,Chưa có ngày ship trên PO Data,,,3400,3400,
+2027-01-02 10:36,REBXH005,solerebel,REB237,300,,Chưa có ngày ship trên PO Data,,,3400,3400,
+2027-01-02 10:36,REBXH005,solerebel,REB286,300,,Chưa có ngày ship trên PO Data,,,3400,3400,
+2027-01-02 10:36,REBXH005,solerebel,REB298,500,,Chưa có ngày ship trên PO Data,,,3400,3400,
+2027-01-02 10:36,REBXH005,solerebel,REB299,500,,Chưa có ngày ship trên PO Data,,,3400,3400,
+2027-01-02 10:36,SRBN014_01,sockjar,SR362,500,,Chưa có Shipping method trên PO Data và file order,,,0,1400,
+2027-01-02 10:36,SRBN014_01,sockjar,SR401,300,,Chưa có Shipping method trên PO Data và file order,,,0,1400,
+2027-01-02 10:36,SRBN014_01,sockjar,SR766,300,,Chưa có Shipping method trên PO Data và file order,,,0,1400,
+2027-01-02 10:36,SRBN014_01,sockjar,SR979,300,,Chưa có Shipping method trên PO Data và file order,,,0,1400,
+2027-01-02 10:36,SRBN014_02,sockjar,SR1012,300,,Chưa có Shipping method trên PO Data và file order,,,0,3700,
+2027-01-02 10:36,SRBN014_02,sockjar,SR1219,300,,Chưa có Shipping method trên PO Data và file order,,,0,3700,
+2027-01-02 10:36,SRBN014_02,sockjar,SR352,300,,Chưa có Shipping method trên PO Data và file order,,,0,3700,
+2027-01-02 10:36,SRBN014_02,sockjar,SR355,200,,Chưa có Shipping method trên PO Data và file order,,,0,3700,
+2027-01-02 10:36,SRBN014_02,sockjar,SR356,300,,Chưa có Shipping method trên PO Data và file order,,,0,3700,
+2027-01-02 10:36,SRBN014_02,sockjar,SR357,300,,Chưa có Shipping method trên PO Data và file order,,,0,3700,
+2027-01-02 10:36,SRBN014_02,sockjar,SR361,300,,Chưa có Shipping method trên PO Data và file order,,,0,3700,
+2027-01-02 10:36,SRBN014_02,sockjar,SR368,300,,Chưa có Shipping method trên PO Data và file order,,,0,3700,
+2027-01-02 10:36,SRBN014_02,sockjar,SR378,300,,Chưa có Shipping method trên PO Data và file order,,,0,3700,
+2027-01-02 10:36,SRBN014_02,sockjar,SR386,200,,Chưa có Shipping method trên PO Data và file order,,,0,3700,
+2027-01-02 10:36,SRBN014_02,sockjar,SR394,300,,Chưa có Shipping method trên PO Data và file order,,,0,3700,
+2027-01-02 10:36,SRBN014_02,sockjar,SR403,300,,Chưa có Shipping method trên PO Data và file order,,,0,3700,
+2027-01-02 10:36,SRBN014_02,sockjar,SR409,300,,Chưa có Shipping method trên PO Data và file order,,,0,3700,
+2027-01-02 10:36,SRBN015,sockjar,SR1035,300,,Chưa có ngày ship trên PO Data,,,3300,3300,
+2027-01-02 10:36,SRBN015,sockjar,SR199,300,,Chưa có ngày ship trên PO Data,,,3300,3300,
+2027-01-02 10:36,SRBN015,sockjar,SR369,300,,Chưa có ngày ship trên PO Data,,,3300,3300,
+2027-01-02 10:36,SRBN015,sockjar,SR372,300,,Chưa có ngày ship trên PO Data,,,3300,3300,
+2027-01-02 10:36,SRBN015,sockjar,SR385,1000,,Chưa có ngày ship trên PO Data,,,3300,3300,
+2027-01-02 10:36,SRBN015,sockjar,SR388,300,,Chưa có ngày ship trên PO Data,,,3300,3300,
+2027-01-02 10:36,SRBN015,sockjar,SR406,300,,Chưa có ngày ship trên PO Data,,,3300,3300,
+2027-01-02 10:36,SRBN015,sockjar,SR976,500,,Chưa có ngày ship trên PO Data,,,3300,3300,
+2027-01-02 10:36,SRCM019_01,sockjar,SR663,500,,Chưa có Shipping method trên PO Data và file order,,,500,500,
+2027-01-02 10:36,SRCM019_02,sockjar,SR218,500,,Chưa có Shipping method trên PO Data và file order,,,7100,7100,
+2027-01-02 10:36,SRCM019_02,sockjar,SR227,500,,Chưa có Shipping method trên PO Data và file order,,,7100,7100,
+2027-01-02 10:36,SRCM019_02,sockjar,SR453,1000,,Chưa có Shipping method trên PO Data và file order,,,7100,7100,
+2027-01-02 10:36,SRCM019_02,sockjar,SR571,1000,,Chưa có Shipping method trên PO Data và file order,,,7100,7100,
+2027-01-02 10:36,SRCM019_02,sockjar,SR667,500,,Chưa có Shipping method trên PO Data và file order,,,7100,7100,
+2027-01-02 10:36,SRCM019_02,sockjar,SR754,500,,Chưa có Shipping method trên PO Data và file order,,,7100,7100,
+2027-01-02 10:36,SRCM019_02,sockjar,SR763,300,,Chưa có Shipping method trên PO Data và file order,,,7100,7100,
+2027-01-02 10:36,SRCM019_02,sockjar,SR814,1500,,Chưa có Shipping method trên PO Data và file order,,,7100,7100,
+2027-01-02 10:36,SRCM019_02,sockjar,SR838,300,,Chưa có Shipping method trên PO Data và file order,,,7100,7100,
+2027-01-02 10:36,SRCM019_02,sockjar,SR840,500,,Chưa có Shipping method trên PO Data và file order,,,7100,7100,
+2027-01-02 10:36,SRCM019_02,sockjar,SR871,500,,Chưa có Shipping method trên PO Data và file order,,,7100,7100,
+2027-01-02 10:36,SRCM020,sockjar,SR1258,300,,Chưa có Shipping method trên PO Data và file order,,,4600,4500,"PO Data ghi 4.600, file order ghi 4.500"
+2027-01-02 10:36,SRCM020,sockjar,SR1260,300,,Chưa có Shipping method trên PO Data và file order,,,4600,4500,"PO Data ghi 4.600, file order ghi 4.500"
+2027-01-02 10:36,SRCM020,sockjar,SR584,300,,Chưa có Shipping method trên PO Data và file order,,,4600,4500,"PO Data ghi 4.600, file order ghi 4.500"
+2027-01-02 10:36,SRCM020,sockjar,SR616,300,,Chưa có Shipping method trên PO Data và file order,,,4600,4500,"PO Data ghi 4.600, file order ghi 4.500"
+2027-01-02 10:36,SRCM020,sockjar,SR624,300,,Chưa có Shipping method trên PO Data và file order,,,4600,4500,"PO Data ghi 4.600, file order ghi 4.500"
+2027-01-02 10:36,SRCM020,sockjar,SR638,300,,Chưa có Shipping method trên PO Data và file order,,,4600,4500,"PO Data ghi 4.600, file order ghi 4.500"
+2027-01-02 10:36,SRCM020,sockjar,SR639,300,,Chưa có Shipping method trên PO Data và file order,,,4600,4500,"PO Data ghi 4.600, file order ghi 4.500"
+2027-01-02 10:36,SRCM020,sockjar,SR648,300,,Chưa có Shipping method trên PO Data và file order,,,4600,4500,"PO Data ghi 4.600, file order ghi 4.500"
+2027-01-02 10:36,SRCM020,sockjar,SR661,300,,Chưa có Shipping method trên PO Data và file order,,,4600,4500,"PO Data ghi 4.600, file order ghi 4.500"
+2027-01-02 10:36,SRCM020,sockjar,SR669,300,,Chưa có Shipping method trên PO Data và file order,,,4600,4500,"PO Data ghi 4.600, file order ghi 4.500"
+2027-01-02 10:36,SRCM020,sockjar,SR720,300,,Chưa có Shipping method trên PO Data và file order,,,4600,4500,"PO Data ghi 4.600, file order ghi 4.500"
+2027-01-02 10:36,SRCM020,sockjar,SR765,300,,Chưa có Shipping method trên PO Data và file order,,,4600,4500,"PO Data ghi 4.600, file order ghi 4.500"
+2027-01-02 10:36,SRCM020,sockjar,SR792,300,,Chưa có Shipping method trên PO Data và file order,,,4600,4500,"PO Data ghi 4.600, file order ghi 4.500"
+2027-01-02 10:36,SRCM020,sockjar,SR925,300,,Chưa có Shipping method trên PO Data và file order,,,4600,4500,"PO Data ghi 4.600, file order ghi 4.500"
+2027-01-02 10:36,SRCM020,sockjar,SR931,300,,Chưa có Shipping method trên PO Data và file order,,,4600,4500,"PO Data ghi 4.600, file order ghi 4.500"
+2027-01-02 10:36,SRCM021,sockjar,SR036,300,,Chưa có ngày ship trên PO Data,,,2600,2600,
+2027-01-02 10:36,SRCM021,sockjar,SR038,300,,Chưa có ngày ship trên PO Data,,,2600,2600,
+2027-01-02 10:36,SRCM021,sockjar,SR1118,300,,Chưa có ngày ship trên PO Data,,,2600,2600,
+2027-01-02 10:36,SRCM021,sockjar,SR1221,300,,Chưa có ngày ship trên PO Data,,,2600,2600,
+2027-01-02 10:36,SRCM021,sockjar,SR502,300,,Chưa có ngày ship trên PO Data,,,2600,2600,
+2027-01-02 10:36,SRCM021,sockjar,SR656,300,,Chưa có ngày ship trên PO Data,,,2600,2600,
+2027-01-02 10:36,SRCM021,sockjar,SR800,500,,Chưa có ngày ship trên PO Data,,,2600,2600,
+2027-01-02 10:36,SRCM021,sockjar,SR802,300,,Chưa có ngày ship trên PO Data,,,2600,2600,
+2027-01-02 10:36,SRHF019,sockjar,SR1297,300,,Chưa có Shipping method trên PO Data và file order,,,2100,2100,
+2027-01-02 10:36,SRHF019,sockjar,SR1298,300,,Chưa có Shipping method trên PO Data và file order,,,2100,2100,
+2027-01-02 10:36,SRHF019,sockjar,SR1299,300,,Chưa có Shipping method trên PO Data và file order,,,2100,2100,
+2027-01-02 10:36,SRHF019,sockjar,SR1303,300,,Chưa có Shipping method trên PO Data và file order,,,2100,2100,
+2027-01-02 10:36,SRHF019,sockjar,SR1306,300,,Chưa có Shipping method trên PO Data và file order,,,2100,2100,
+2027-01-02 10:36,SRHF019,sockjar,SR1308,300,,Chưa có Shipping method trên PO Data và file order,,,2100,2100,
+2027-01-02 10:36,SRHF019,sockjar,SR1309,300,,Chưa có Shipping method trên PO Data và file order,,,2100,2100,
+2027-01-02 10:36,SRHF020,sockjar,SR629,300,,Chưa có Shipping method trên PO Data và file order,,,600,600,
+2027-01-02 10:36,SRHF020,sockjar,SR917,300,,Chưa có Shipping method trên PO Data và file order,,,600,600,
+2027-01-02 10:36,SRHF021_01,sockjar,SR1113,3000,,Chưa có Shipping method trên PO Data và file order,,,3400,3400,
+2027-01-02 10:36,SRHF021_01,sockjar,SR613,200,,Chưa có Shipping method trên PO Data và file order,,,3400,3400,
+2027-01-02 10:36,SRHF021_01,sockjar,SR944,200,,Chưa có Shipping method trên PO Data và file order,,,3400,3400,
+2027-01-02 10:36,SRHF021_02,sockjar,SR1015,300,,Chưa có Shipping method trên PO Data và file order,,,11400,11400,
+2027-01-02 10:36,SRHF021_02,sockjar,SR1111,800,,Chưa có Shipping method trên PO Data và file order,,,11400,11400,
+2027-01-02 10:36,SRHF021_02,sockjar,SR1113,3000,,Chưa có Shipping method trên PO Data và file order,,,11400,11400,
+2027-01-02 10:36,SRHF021_02,sockjar,SR471,500,,Chưa có Shipping method trên PO Data và file order,,,11400,11400,
+2027-01-02 10:36,SRHF021_02,sockjar,SR473,700,,Chưa có Shipping method trên PO Data và file order,,,11400,11400,
+2027-01-02 10:36,SRHF021_02,sockjar,SR508,500,,Chưa có Shipping method trên PO Data và file order,,,11400,11400,
+2027-01-02 10:36,SRHF021_02,sockjar,SR510,500,,Chưa có Shipping method trên PO Data và file order,,,11400,11400,
+2027-01-02 10:36,SRHF021_02,sockjar,SR577,1000,,Chưa có Shipping method trên PO Data và file order,,,11400,11400,
+2027-01-02 10:36,SRHF021_02,sockjar,SR750,600,,Chưa có Shipping method trên PO Data và file order,,,11400,11400,
+2027-01-02 10:36,SRHF021_02,sockjar,SR761,500,,Chưa có Shipping method trên PO Data và file order,,,11400,11400,
+2027-01-02 10:36,SRHF021_02,sockjar,SR768,600,,Chưa có Shipping method trên PO Data và file order,,,11400,11400,
+2027-01-02 10:36,SRHF021_02,sockjar,SR890,1200,,Chưa có Shipping method trên PO Data và file order,,,11400,11400,
+2027-01-02 10:36,SRHF021_02,sockjar,SR898,500,,Chưa có Shipping method trên PO Data và file order,,,11400,11400,
+2027-01-02 10:36,SRHF021_02,sockjar,SR921,700,,Chưa có Shipping method trên PO Data và file order,,,11400,11400,
+2027-01-02 10:36,SRHF022,sockjar,SR1113,4000,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF022,sockjar,SR1262,400,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF022,sockjar,SR219,300,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF022,sockjar,SR482,300,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF022,sockjar,SR564,300,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF022,sockjar,SR622,300,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF022,sockjar,SR654,300,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF022,sockjar,SR664,300,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF022,sockjar,SR714,300,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF022,sockjar,SR755,400,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF022,sockjar,SR760,300,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF022,sockjar,SR762,300,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF022,sockjar,SR772,300,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF022,sockjar,SR776,300,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF022,sockjar,SR784,300,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF022,sockjar,SR788,400,,Chưa có Shipping method trên PO Data và file order,,,8800,8800,
+2027-01-02 10:36,SRHF023,sockjar,SR221,300,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR475,500,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR501,500,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR505,500,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR521,300,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR544,300,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR556,300,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR594,300,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR596,300,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR597,300,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR598,300,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR599,300,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR600,300,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR620,300,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR643,300,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR657,300,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR781,500,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR885,500,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR888,500,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR889,500,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR912,300,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRHF023,sockjar,SR963,300,,Chưa có ngày ship trên PO Data,,,7500,8000,"PO Data ghi 7.500, file order ghi 8.000"
+2027-01-02 10:36,SRKT003,sockjar,SR1170,300,,Chưa có Shipping method trên PO Data và file order,,,900,900,
+2027-01-02 10:36,SRKT003,sockjar,SR1171,300,,Chưa có Shipping method trên PO Data và file order,,,900,900,
+2027-01-02 10:36,SRKT003,sockjar,SR1240,300,,Chưa có Shipping method trên PO Data và file order,,,900,900,
+2027-01-02 10:36,SRTX002,sockjar,SR1244,300,,Chưa có Shipping method trên PO Data và file order,,,1300,1300,
+2027-01-02 10:36,SRTX002,sockjar,SR1250,500,,Chưa có Shipping method trên PO Data và file order,,,1300,1300,
+2027-01-02 10:36,SRTX002,sockjar,SR998,500,,Chưa có Shipping method trên PO Data và file order,,,1300,1300,
+2027-01-02 10:36,SRXH024,sockjar,SR1300,500,,Chưa có Shipping method trên PO Data và file order,,,2700,2700,
+2027-01-02 10:36,SRXH024,sockjar,SR1301,300,,Chưa có Shipping method trên PO Data và file order,,,2700,2700,
+2027-01-02 10:36,SRXH024,sockjar,SR1302,300,,Chưa có Shipping method trên PO Data và file order,,,2700,2700,
+2027-01-02 10:36,SRXH024,sockjar,SR1304,500,,Chưa có Shipping method trên PO Data và file order,,,2700,2700,
+2027-01-02 10:36,SRXH024,sockjar,SR1305,500,,Chưa có Shipping method trên PO Data và file order,,,2700,2700,
+2027-01-02 10:36,SRXH024,sockjar,SR1307,300,,Chưa có Shipping method trên PO Data và file order,,,2700,2700,
+2027-01-02 10:36,SRXH024,sockjar,SR1310,300,,Chưa có Shipping method trên PO Data và file order,,,2700,2700,
+2027-01-02 10:36,SRXH025,sockjar,SR008,600,,Chưa có Shipping method trên PO Data và file order,,,1200,1200,
+2027-01-02 10:36,SRXH025,sockjar,SR030,600,,Chưa có Shipping method trên PO Data và file order,,,1200,1200,
+2027-01-02 10:36,SRXH026_01,sockjar,SR185,400,2027-02-16,PO Data: Expect Shipout 17/01 + 30 ngày (Express Sea),Express Sea,,4800,4800,
+2027-01-02 10:36,SRXH026_01,sockjar,SR186,300,2027-02-16,PO Data: Expect Shipout 17/01 + 30 ngày (Express Sea),Express Sea,,4800,4800,
+2027-01-02 10:36,SRXH026_01,sockjar,SR485,1500,2027-02-16,PO Data: Expect Shipout 17/01 + 30 ngày (Express Sea),Express Sea,,4800,4800,
+2027-01-02 10:36,SRXH026_01,sockjar,SR539,1000,2027-02-16,PO Data: Expect Shipout 17/01 + 30 ngày (Express Sea),Express Sea,,4800,4800,
+2027-01-02 10:36,SRXH026_01,sockjar,SR926,800,2027-02-16,PO Data: Expect Shipout 17/01 + 30 ngày (Express Sea),Express Sea,,4800,4800,
+2027-01-02 10:36,SRXH026_01,sockjar,SR960,800,2027-02-16,PO Data: Expect Shipout 17/01 + 30 ngày (Express Sea),Express Sea,,4800,4800,
+2027-01-02 10:36,SRXH026_02,sockjar,SR1114,300,2027-03-08,PO Data: Expect Shipout 22/01 + 45 ngày (Slow Sea),Slow Sea,,11900,11900,
+2027-01-02 10:36,SRXH026_02,sockjar,SR323,300,2027-03-08,PO Data: Expect Shipout 22/01 + 45 ngày (Slow Sea),Slow Sea,,11900,11900,
+2027-01-02 10:36,SRXH026_02,sockjar,SR340,500,2027-03-08,PO Data: Expect Shipout 22/01 + 45 ngày (Slow Sea),Slow Sea,,11900,11900,
+2027-01-02 10:36,SRXH026_02,sockjar,SR344,300,2027-03-08,PO Data: Expect Shipout 22/01 + 45 ngày (Slow Sea),Slow Sea,,11900,11900,
+2027-01-02 10:36,SRXH026_02,sockjar,SR466,1800,2027-03-08,PO Data: Expect Shipout 22/01 + 45 ngày (Slow Sea),Slow Sea,,11900,11900,
+2027-01-02 10:36,SRXH026_02,sockjar,SR477,700,2027-03-08,PO Data: Expect Shipout 22/01 + 45 ngày (Slow Sea),Slow Sea,,11900,11900,
+2027-01-02 10:36,SRXH026_02,sockjar,SR485,3500,2027-03-08,PO Data: Expect Shipout 22/01 + 45 ngày (Slow Sea),Slow Sea,,11900,11900,
+2027-01-02 10:36,SRXH026_02,sockjar,SR582,3000,2027-03-08,PO Data: Expect Shipout 22/01 + 45 ngày (Slow Sea),Slow Sea,,11900,11900,
+2027-01-02 10:36,SRXH026_02,sockjar,SR652,300,2027-03-08,PO Data: Expect Shipout 22/01 + 45 ngày (Slow Sea),Slow Sea,,11900,11900,
+2027-01-02 10:36,SRXH026_02,sockjar,SR861,300,2027-03-08,PO Data: Expect Shipout 22/01 + 45 ngày (Slow Sea),Slow Sea,,11900,11900,
+2027-01-02 10:36,SRXH026_02,sockjar,SR869,300,2027-03-08,PO Data: Expect Shipout 22/01 + 45 ngày (Slow Sea),Slow Sea,,11900,11900,
+2027-01-02 10:36,SRXH026_02,sockjar,SR881,300,2027-03-08,PO Data: Expect Shipout 22/01 + 45 ngày (Slow Sea),Slow Sea,,11900,11900,
+2027-01-02 10:36,SRXH026_02,sockjar,SR882,300,2027-03-08,PO Data: Expect Shipout 22/01 + 45 ngày (Slow Sea),Slow Sea,,11900,11900,
+2027-01-02 10:36,SRXH027,sockjar,SR017,800,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR1128,700,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR123,300,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR129,300,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR300,800,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR301,500,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR316,700,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR319,700,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR418,400,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR424,300,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR437,500,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR438,500,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR468,500,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR470,500,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR478,500,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR480,500,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR512,500,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR538,300,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR539,2000,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR568,300,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR569,300,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR640,400,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR666,300,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR668,300,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR670,500,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR673,300,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR677,300,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR739,300,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR746,300,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH027,sockjar,SR782,300,,Chưa có Shipping method trên PO Data và file order,,,14900,14900,
+2027-01-02 10:36,SRXH028,sockjar,SR075,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR084,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR094,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR1102,500,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR1205,500,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR1217,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR1234,500,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR1263,500,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR243,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR264,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR297,500,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR429,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR435,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR526,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR528,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR529,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR533,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR535,500,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR543,700,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR561,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR619,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR627,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR645,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR646,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR850,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR913,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR923,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR930,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXH028,sockjar,SR995,300,,Chưa có ngày ship trên PO Data,,,10000,10300,"PO Data ghi 10.000, file order ghi 10.300"
+2027-01-02 10:36,SRXW002,sockjar,SR1290,500,,Chưa có Shipping method trên PO Data và file order,,,3500,3500,
+2027-01-02 10:36,SRXW002,sockjar,SR1291,500,,Chưa có Shipping method trên PO Data và file order,,,3500,3500,
+2027-01-02 10:36,SRXW002,sockjar,SR1292,500,,Chưa có Shipping method trên PO Data và file order,,,3500,3500,
+2027-01-02 10:36,SRXW002,sockjar,SR1293,500,,Chưa có Shipping method trên PO Data và file order,,,3500,3500,
+2027-01-02 10:36,SRXW002,sockjar,SR1294,500,,Chưa có Shipping method trên PO Data và file order,,,3500,3500,
+2027-01-02 10:36,SRXW002,sockjar,SR1295,500,,Chưa có Shipping method trên PO Data và file order,,,3500,3500,
+2027-01-02 10:36,SRXW002,sockjar,SR1296,500,,Chưa có Shipping method trên PO Data và file order,,,3500,3500,
+2027-01-02 10:36,SRXW003,sockjar,SR1281,100,2027-01-23,PO Data: Confirm Ship out 08/01 + 15 ngày (Air),Air,FBA1B2XG0Y4F,4500,1700,"PO Data ghi 4.500, file order ghi 1.700"
+2027-01-02 10:36,SRXW003,sockjar,SR1282,500,,Chưa có Shipping method trên PO Data và file order,,,4500,1700,"PO Data ghi 4.500, file order ghi 1.700"
+2027-01-02 10:36,SRXW003,sockjar,SR1283,500,,Chưa có Shipping method trên PO Data và file order,,,4500,1700,"PO Data ghi 4.500, file order ghi 1.700"
+2027-01-02 10:36,SRXW003,sockjar,SR1284,100,2027-01-23,PO Data: Confirm Ship out 08/01 + 15 ngày (Air),Air,FBA1B2XDBZHR,4500,1700,"PO Data ghi 4.500, file order ghi 1.700"
+2027-01-02 10:36,SRXW003,sockjar,SR1285,100,2027-01-23,PO Data: Confirm Ship out 08/01 + 15 ngày (Air),Air,FBA1B2XB2DLL,4500,1700,"PO Data ghi 4.500, file order ghi 1.700"
+2027-01-02 10:36,SRXW003,sockjar,SR1286,100,2027-01-23,PO Data: Confirm Ship out 08/01 + 15 ngày (Air),Air,FBA1B2XB2DLL,4500,1700,"PO Data ghi 4.500, file order ghi 1.700"
+2027-01-02 10:36,SRXW003,sockjar,SR1287,100,2027-01-23,PO Data: Confirm Ship out 08/01 + 15 ngày (Air),Air,FBA1B2XDBZHR,4500,1700,"PO Data ghi 4.500, file order ghi 1.700"
+2027-01-02 10:36,SRXW003,sockjar,SR1288,100,2027-01-23,PO Data: Confirm Ship out 08/01 + 15 ngày (Air),Air,FBA1B2XG0Y4F,4500,1700,"PO Data ghi 4.500, file order ghi 1.700"
+2027-01-02 10:36,SRXW003,sockjar,SR1289,100,2027-01-23,PO Data: Confirm Ship out 08/01 + 15 ngày (Air),Air,FBA1B2ZK5P96,4500,1700,"PO Data ghi 4.500, file order ghi 1.700"

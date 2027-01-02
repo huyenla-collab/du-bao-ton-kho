@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>So sale hai kỳ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fs:13px;--nen:#F7EFE5;--the:#ffffff;--chu:#222222;--mo:#6b6b6b;--vach:#e6ddd2;--luoi:#efe8df;
+ --k1:#0E9AA0;--k2:#FD5825;--k1c:#174E51;--k2c:#76270A;--bong:0 1px 3px rgba(0,0,0,.08);}
+[data-nen=toi]{color-scheme:dark;--nen:#111111;--the:#191919;--chu:#eeeeee;--mo:#a0a0a0;--vach:#333;--luoi:#262626;--k1c:#7fd3d6;--k2c:#ffb08f;--bong:none}
+*{box-sizing:border-box}
+body{margin:0;background:var(--nen);color:var(--chu);font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:var(--fs)}
+header{display:flex;align-items:center;gap:12px;padding:10px 18px;flex-wrap:wrap}
+h1{font-size:1.25em;margin:0;font-weight:700}
+.mo{color:var(--mo)}
+.phai{margin-left:auto;display:flex;gap:6px;align-items:center}
+button,select,input{font:inherit;color:var(--chu);background:var(--the);border:1px solid var(--vach);border-radius:7px;padding:5px 9px}
+button{cursor:pointer}
+button:hover{border-color:var(--mo)}
+.hang{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:0 18px 10px}
+.tong{display:flex;gap:10px;padding:0 18px 12px;flex-wrap:wrap}
+.o{background:var(--the);box-shadow:var(--bong);border-radius:10px;padding:10px 14px;min-width:170px}
+.o .t{color:var(--mo);font-size:.92em}
+.o .s{font-size:1.65em;font-weight:700;margin-top:2px}
+.o .k{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.luoi{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 18px 18px}
+@media(max-width:900px){.luoi{grid-template-columns:1fr}}
+.the{background:var(--the);box-shadow:var(--bong);border-radius:10px;padding:12px 14px;min-width:0}
+.dau{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.nhan{font-weight:700;padding:2px 9px;border-radius:6px}
+.k1 .nhan{background:color-mix(in srgb,var(--k1) 16%,transparent);color:var(--k1c)}
+.k2 .nhan{background:color-mix(in srgb,var(--k2) 16%,transparent);color:var(--k2c)}
+.chon{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.chon select{max-width:190px}
+.chon input[list]{width:200px}
+.canh{border-radius:50%;width:24px;height:24px;padding:0;font-weight:700;color:#fff;background:var(--k2);border:none;display:none}
+.canh.co{display:inline-block}
+.so{font-size:1.5em;font-weight:700}
+.mota{color:var(--mo);min-height:2.8em;margin:1px 0 4px;line-height:1.4em}
+svg{display:block;width:100%;height:260px;overflow:visible}
+svg text{fill:var(--mo);font-size:11px;font-family:inherit}
+.tip{position:fixed;pointer-events:none;background:var(--the);color:var(--chu);box-shadow:0 2px 10px rgba(0,0,0,.18);border-radius:7px;padding:6px 9px;display:none;z-index:5;font-size:.95em}
+.tip b{font-size:1.1em}
+.bang{display:none;max-height:240px;overflow:auto;margin-top:8px;font-size:.95em}
+.bang table{border-collapse:collapse;width:100%}
+.bang td{padding:3px 6px;border-bottom:1px solid var(--luoi)}
+.bang td:last-child{text-align:right}
+.man{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;align-items:center;justify-content:center;z-index:9}
+.man .hop{background:var(--the);border-radius:12px;padding:16px 18px;max-width:640px;width:92%;max-height:80vh;overflow:auto;box-shadow:0 6px 30px rgba(0,0,0,.3)}
+.hop h3{margin:0 0 8px;font-size:1.1em}
+.hop table{border-collapse:collapse;width:100%;margin:6px 0 12px}
+.hop td,.hop th{padding:4px 6px;border-bottom:1px solid var(--luoi);text-align:left;font-weight:normal}
+.hop th{color:var(--mo)}
+.hop td.r{text-align:right}
+footer{padding:0 18px 18px;color:var(--mo);font-size:.9em}
+</style>
+</head>
+<body>
+<header>
+ <h1>So sale hai kỳ</h1><span class="mo" id="moc"></span>
+ <div class="phai"><span class="mo">Cỡ chữ</span><button id="nho">−</button><button id="to">+</button><button id="doiNen">Tối</button></div>
+</header>
+<div class="hang">
+ <span class="mo">Chọn nhanh</span>
+ <button data-nhanh="thang">Tháng này so tháng trước</button>
+ <button data-nhanh="quy">Quý này so quý trước</button>
+ <button data-nhanh="nam">Từ đầu năm, so cùng kỳ năm trước</button>
+ <button data-nhanh="30">30 ngày gần nhất, so cùng kỳ năm trước</button>
+ <span class="mo" style="margin-left:8px">Xem theo</span>
+ <select id="hat"><option value="tu">Tự chọn</option><option value="ngay">Ngày</option><option value="tuan">Tuần</option><option value="thang">Tháng</option></select>
+ <label class="mo"><input type="checkbox" id="cungThang" checked style="vertical-align:middle"> Hai biểu đồ cùng thang</label>
+</div>
+<div class="tong">
+ <div class="o"><div class="t"><span class="k" style="background:var(--k1)"></span>Kỳ 1</div><div class="s" id="t1"></div></div>
+ <div class="o"><div class="t"><span class="k" style="background:var(--k2)"></span>Kỳ 2</div><div class="s" id="t2"></div></div>
+ <div class="o"><div class="t">Chênh lệch, kỳ 2 so với kỳ 1</div><div class="s" id="tc"></div></div>
+</div>
+<div class="luoi">
+ <div class="the k1" id="the1"></div>
+ <div class="the k2" id="the2"></div>
+</div>
+<footer id="chan"></footer>
+<div class="tip" id="tip"></div>
+<div class="man" id="man"><div class="hop" id="hop"></div></div>
+<datalist id="dsSku"></datalist>
+<script src="du_lieu.js"></script>
+<script>
+(function(){
+const D = window.DU_LIEU, NHOM = D.nhom;
+const MS = 86400000, D0 = Date.parse(D.ngay_dau + "T00:00:00Z"), NCUOI = (Date.parse(D.ngay_cuoi + "T00:00:00Z") - D0) / MS;
+const NDAI = NCUOI + 1;
+const fmt = n => n.toLocaleString("vi-VN");
+const iso = i => new Date(D0 + i * MS).toISOString().slice(0, 10);
+const vn = s => s.slice(8, 10) + "/" + s.slice(5, 7) + "/" + s.slice(0, 4);
+const idx = s => Math.round((Date.parse(s + "T00:00:00Z") - D0) / MS);
+const $ = id => document.getElementById(id);
+const el = (t, p, txt) => { const e = document.createElement(t); if (txt != null) e.textContent = txt; if (p) p.appendChild(e); return e; };
+
+// Mảng số theo ngày cho từng nhóm, dựng khi cần.
+const day = new Map();
+function mang(g) { let a = day.get(g.id); if (!a) { a = new Float64Array(NDAI); for (let i = 0; i < g.s.length; i += 2) a[g.s[i]] += g.s[i + 1]; day.set(g.id, a); } return a; }
+const LOAI = [...new Set(NHOM.map(g => g.loai))].sort((a, b) => (b === "Socks") - (a === "Socks") || a.localeCompare(b));
+const TONG_NHOM = g => { let t = 0; for (let i = 1; i < g.s.length; i += 2) t += g.s[i]; return t; };
+NHOM.forEach(g => { g.tong = TONG_NHOM(g); g.dau = g.s.length ? g.s[0] : null; g.cuoi = g.s.length ? g.s[g.s.length - 2] : null; });
+const THEO_ID = new Map(NHOM.map(g => [g.id, g]));
+const nhanSku = g => g.id + " · " + g.brand + " · " + g.niche + (g.gop.length ? " · gộp " + g.gop.length + " mã" : "");
+const dsl = $("dsSku");
+[...NHOM].sort((a, b) => b.tong - a.tong).forEach(g => { const o = el("option", dsl); o.value = nhanSku(g); });
+
+const KY = [{ so: 1 }, { so: 2 }];
+function dungThe(k) {
+  const t = $("the" + k.so); t.textContent = "";
+  const dau = el("div", t); dau.className = "dau";
+  el("span", dau, "Kỳ " + k.so).className = "nhan";
+  k.tu = el("input", dau); k.tu.type = "date"; k.tu.min = D.ngay_dau; k.tu.max = D.ngay_cuoi;
+  el("span", dau, "tới").className = "mo";
+  k.den = el("input", dau); k.den.type = "date"; k.den.min = D.ngay_dau; k.den.max = D.ngay_cuoi;
+  k.canh = el("button", dau, "!"); k.canh.className = "canh"; k.canh.title = "Ghi chú";
+  const xemSo = el("button", dau, "Xem số"); xemSo.style.marginLeft = "auto";
+  const chon = el("div", t); chon.className = "chon";
+  k.loai = el("select", chon); el("option", k.loai, "Mọi loại sản phẩm").value = "";
+  LOAI.forEach(l => el("option", k.loai, l).value = l);
+  k.niche = el("select", chon);
+  k.sku = el("input", chon); k.sku.setAttribute("list", "dsSku"); k.sku.placeholder = "Gõ SKU để chọn";
+  const xoa = el("button", chon, "Bỏ chọn SKU");
+  const so = el("div", t); so.className = "so"; k.so_el = so; k.mota = el("div", t); k.mota.className = "mota";
+  k.svg = document.createElementNS("http://www.w3.org/2000/svg", "svg"); t.appendChild(k.svg);
+  k.bang = el("div", t); k.bang.className = "bang";
+  xemSo.onclick = () => { k.bang.style.display = k.bang.style.display === "block" ? "none" : "block"; };
+  k.loai.onchange = () => { napNiche(k); k.sku.value = ""; ve(); };
+  k.niche.onchange = () => { k.sku.value = ""; ve(); };
+  k.sku.onchange = () => { const g = timSku(k.sku.value); if (g) { k.sku.value = g.id; } ve(); };
+  xoa.onclick = () => { k.sku.value = ""; ve(); };
+  k.tu.onchange = k.den.onchange = ve;
+  k.canh.onclick = () => moGhiChu(k);
+  napNiche(k);
+}
+function napNiche(k) {
+  k.niche.textContent = ""; el("option", k.niche, "Mọi niche").value = ""; k.niche.title = k.loai.value ? "" : "Chọn loại sản phẩm trước để lọc niche";
+  if (!k.loai.value) { k.niche.disabled = true; return; }
+  k.niche.disabled = false;
+  const dem = new Map();
+  NHOM.forEach(g => { if (g.loai === k.loai.value) dem.set(g.niche, (dem.get(g.niche) || 0) + g.tong); });
+  [...dem.keys()].sort((a, b) => a.localeCompare(b)).forEach(n => el("option", k.niche, n).value = n);
+}
+function timSku(v) {
+  v = (v || "").trim(); if (!v) return null;
+  const ma = v.split(" · ")[0].trim().toUpperCase();
+  if (THEO_ID.has(ma)) return THEO_ID.get(ma);
+  return NHOM.find(g => g.id.toUpperCase() === ma || g.gop.some(x => x[0].toUpperCase() === ma)) || null;
+}
+// Tập sản phẩm đang chọn của một kỳ.
+function tap(k) {
+  const g = timSku(k.sku.value);
+  if (g) return { ten: g.id + " (" + g.brand + ", " + g.niche + ")", ds: [g], sku: g };
+  if (k.loai.value && k.niche.value) return { ten: k.loai.value + ", niche " + k.niche.value, ds: NHOM.filter(x => x.loai === k.loai.value && x.niche === k.niche.value) };
+  if (k.loai.value) return { ten: "Mọi " + k.loai.value, ds: NHOM.filter(x => x.loai === k.loai.value) };
+  return { ten: "Tổng mọi sản phẩm", ds: NHOM };
+}
+const cache = new Map();
+function cong(ds, khoa) {
+  if (cache.has(khoa)) return cache.get(khoa);
+  const a = new Float64Array(NDAI); ds.forEach(g => { const m = mang(g); for (let i = 0; i < NDAI; i++) a[i] += m[i]; });
+  cache.set(khoa, a); return a;
+}
+// Chia kỳ thành cột theo ngày, tuần (bắt đầu thứ Hai) hoặc tháng.
+function chiaCot(i0, i1, hat) {
+  const cot = [];
+  if (hat === "ngay") { for (let i = i0; i <= i1; i++) cot.push([i, i]); return cot; }
+  let i = i0;
+  while (i <= i1) {
+    const d = new Date(D0 + i * MS); let j;
+    if (hat === "tuan") { const thu = (d.getUTCDay() + 6) % 7; j = i + 6 - thu; }
+    else { const cuoi = Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0); j = Math.round((cuoi - D0) / MS); }
+    j = Math.min(j, i1); cot.push([i, j]); i = j + 1;
+  }
+  return cot;
+}
+function nhanCot(c, hat) {
+  const a = iso(c[0]), b = iso(c[1]);
+  if (hat === "ngay") return vn(a);
+  if (hat === "thang") return "Tháng " + a.slice(5, 7) + "/" + a.slice(0, 4);
+  return vn(a) + " – " + vn(b);
+}
+function nhanTruc(c, hat) {
+  const a = iso(c[0]);
+  if (hat === "thang") return a.slice(5, 7) + "/" + a.slice(2, 4);
+  return a.slice(8, 10) + "/" + a.slice(5, 7);
+}
+function chonHat(n) { const h = $("hat").value; if (h !== "tu") return h; return n <= 62 ? "ngay" : n <= 366 ? "tuan" : "thang"; }
+
+function tinh(k) {
+  let a = k.tu.value, b = k.den.value;
+  if (!a || !b || a > b) return null;
+  const i0 = Math.max(0, idx(a)), i1 = Math.min(NCUOI, idx(b));
+  const t = tap(k);
+  const khoa = t.sku ? "s:" + t.sku.id : "l:" + k.loai.value + "|n:" + k.niche.value;
+  const m = cong(t.ds, khoa);
+  let tong = 0; for (let i = i0; i <= i1; i++) tong += m[i];
+  return { a, b, i0, i1, t, m, tong };
+}
+function ve() {
+  const r = KY.map(tinh);
+  const n = Math.max(...r.map(x => x ? x.i1 - x.i0 + 1 : 0));
+  const hat = chonHat(n);
+  const cots = r.map(x => x ? chiaCot(x.i0, x.i1, hat).map(c => { let s = 0; for (let i = c[0]; i <= c[1]; i++) s += x.m[i]; return { c, s }; }) : []);
+  const tran = $("cungThang").checked ? Math.max(1, ...cots.flat().map(c => c.s)) : null;
+  KY.forEach((k, j) => veThe(k, r[j], cots[j], hat, tran));
+  $("t1").textContent = r[0] ? fmt(r[0].tong) + " cái" : "—";
+  $("t2").textContent = r[1] ? fmt(r[1].tong) + " cái" : "—";
+  if (r[0] && r[1]) {
+    const c = r[1].tong - r[0].tong;
+    $("tc").textContent = (c > 0 ? "+" : c < 0 ? "−" : "") + fmt(Math.abs(c)) + " cái" + (r[0].tong ? ", " + (c > 0 ? "+" : c < 0 ? "−" : "") + (Math.abs(c) / r[0].tong * 100).toLocaleString("vi-VN", { maximumFractionDigits: 1 }) + "%" : ", kỳ 1 không bán");
+  } else $("tc").textContent = "—";
+  luu();
+}
+function veThe(k, x, cot, hat, tran) {
+  const svg = k.svg; svg.textContent = "";
+  k.bang.textContent = "";
+  if (!x) { k.mota.textContent = ""; k.so_el.textContent = "Chọn ngày bắt đầu và kết thúc"; k.canh.classList.remove("co"); return; }
+  k.so_el.textContent = "";
+  el("span", k.so_el, fmt(x.tong) + " cái");
+  k.mota.textContent = x.t.ten + ", từ " + vn(x.a) + " tới " + vn(x.b) + " (" + fmt(idx(x.b) - idx(x.a) + 1) + " ngày)";
+  const W = svg.clientWidth || 500, H = 260, L = 44, R = 6, T = 10, B = 24;
+  const max = tran || Math.max(1, ...cot.map(c => c.s));
+  const buoc = nice(max), top = Math.ceil(max / buoc) * buoc || 1;
+  const NS = "http://www.w3.org/2000/svg";
+  const mk = (t, at, p) => { const e = document.createElementNS(NS, t); for (const q in at) e.setAttribute(q, at[q]); (p || svg).appendChild(e); return e; };
+  for (let v = 0; v <= top; v += buoc) {
+    const y = T + (H - T - B) * (1 - v / top);
+    mk("line", { x1: L, x2: W - R, y1: y, y2: y, stroke: "var(--luoi)", "stroke-width": 1 });
+    const tx = mk("text", { x: L - 6, y: y + 4, "text-anchor": "end" }); tx.textContent = fmt(v);
+  }
+  const n = cot.length, bw = (W - L - R) / n, gap = n > 60 ? 1 : 2, mau = k.so === 1 ? "var(--k1)" : "var(--k2)";
+  const moiNhan = Math.max(1, Math.ceil(n / Math.max(1, Math.floor((W - L) / 52))));
+  const px = i => L + i * bw + bw / 2, py = s => H - B - (H - T - B) * s / top;
+  mk("polyline", { points: cot.map((c, i) => px(i) + "," + py(c.s)).join(" "), fill: "none", stroke: mau, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" });
+  const cham = mk("circle", { r: 4, fill: mau, stroke: "var(--the)", "stroke-width": 2, visibility: "hidden" });
+  if (n <= 31) cot.forEach((c, i) => mk("circle", { cx: px(i), cy: py(c.s), r: 2.5, fill: mau }));
+  cot.forEach((c, i) => {
+    const x0 = L + i * bw;
+    const hit = mk("rect", { x: x0, y: T, width: bw, height: H - T - B, fill: "transparent" });
+    hit.addEventListener("pointerenter", () => { cham.setAttribute("cx", px(i)); cham.setAttribute("cy", py(c.s)); cham.setAttribute("visibility", "visible"); });
+    hit.addEventListener("pointerleave", () => cham.setAttribute("visibility", "hidden"));
+    const ngayCot = c.c[1] - c.c[0] + 1, du = hat === "tuan" ? 7 : hat === "thang" ? new Date(Date.UTC(+iso(c.c[0]).slice(0, 4), +iso(c.c[0]).slice(5, 7), 0)).getUTCDate() : 1;
+    hit.addEventListener("pointermove", e => tip(e, nhanCot(c.c, hat) + (ngayCot < du ? " (chỉ " + ngayCot + " ngày trong kỳ)" : ""), fmt(c.s) + " cái"));
+    hit.addEventListener("pointerleave", () => $("tip").style.display = "none");
+    if (i % moiNhan === 0) { const tx = mk("text", { x: x0 + bw / 2, y: H - 6, "text-anchor": "middle" }); tx.textContent = nhanTruc(c.c, hat); }
+  });
+  mk("line", { x1: L, x2: W - R, y1: H - B, y2: H - B, stroke: "var(--vach)" });
+  const tb = el("table", k.bang);
+  cot.forEach(c => { const tr = el("tr", tb); el("td", tr, nhanCot(c.c, hat)); el("td", tr, fmt(c.s)); });
+  k.ghi = ghiChu(k, x);
+  k.canh.classList.toggle("co", k.ghi.length > 0);
+}
+function nice(m) { const p = Math.pow(10, Math.floor(Math.log10(m / 4 || 1))); const f = m / 4 / p; return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * p; }
+function tip(e, a, b) {
+  const t = $("tip"); t.textContent = ""; el("b", t, b); el("div", t, a).className = "mo";
+  t.style.display = "block"; t.style.left = Math.min(e.clientX + 12, innerWidth - t.offsetWidth - 8) + "px"; t.style.top = (e.clientY - t.offsetHeight - 10) + "px";
+}
+// Ghi chú cho dấu "!": khoảng thiếu số, sản phẩm gộp mã.
+function ghiChu(k, x) {
+  const g = [];
+  if (x.a < D.ngay_dau) g.push({ chu: "Không có số trước " + vn(D.ngay_dau) + ": file đơn hàng bắt đầu từ ngày này, nên phần kỳ trước ngày đó tính là không có số, không phải không bán." });
+  if (x.b > D.ngay_cuoi) g.push({ chu: "Số mới có tới hết " + vn(D.ngay_cuoi) + ". Phần kỳ sau ngày đó chưa có số." });
+  const sk = x.t.sku;
+  if (sk) {
+    if (sk.dau == null || sk.dau > x.i1) g.push({ chu: "Sản phẩm này bắt đầu bán từ " + (sk.dau == null ? "?" : vn(iso(sk.dau))) + ", nên kỳ này chưa có số." });
+    else if (sk.cuoi < x.i0) g.push({ chu: "Sản phẩm này bán lần cuối ngày " + vn(iso(sk.cuoi)) + ", trước kỳ này." });
+    else if (sk.dau > x.i0) g.push({ chu: "Sản phẩm này bắt đầu bán từ " + vn(iso(sk.dau)) + ", nên đầu kỳ chưa có số." });
+    if (sk.gop.length) g.push({ chu: "Sản phẩm này gộp " + sk.gop.length + " mã do relisting hoặc đổi brand. Số trên biểu đồ là tổng các mã:", bang: [sk] });
+  } else {
+    const gop = x.t.ds.filter(s => s.gop.length);
+    if (gop.length) g.push({ chu: "Trong nhóm đang xem có " + fmt(gop.length) + " sản phẩm gộp mã (relisting hoặc đổi brand). Số mỗi sản phẩm là tổng các mã của nó:", bang: gop.sort((a, b) => b.tong - a.tong) });
+  }
+  return g;
+}
+function moGhiChu(k) {
+  const h = $("hop"); h.textContent = "";
+  el("h3", h, "Ghi chú kỳ " + k.so);
+  k.ghi.forEach(m => {
+    el("p", h, m.chu);
+    if (m.bang) {
+      const tb = el("table", h); const th = el("tr", tb);
+      ["Sản phẩm", "Mã", "Brand", "Bán từ", "Bán tới", "Số cái"].forEach(s => el("th", th, s));
+      m.bang.slice(0, 300).forEach(s => s.gop.forEach((r, i) => {
+        const tr = el("tr", tb); el("td", tr, i ? "" : s.id); el("td", tr, r[0]); el("td", tr, r[1] || "chưa bán");
+        el("td", tr, r[2]); el("td", tr, r[3]); el("td", tr, r[4] ? fmt(r[4]) : "").className = "r";
+      }));
+      if (m.bang.length > 300) el("p", h, "Đang hiện 300 sản phẩm bán nhiều nhất trong " + fmt(m.bang.length) + ".").className = "mo";
+    }
+  });
+  const dong = el("button", h, "Đóng"); dong.onclick = () => $("man").style.display = "none";
+  $("man").style.display = "flex";
+}
+$("man").onclick = e => { if (e.target.id === "man") $("man").style.display = "none"; };
+
+// Chọn nhanh: đặt cả hai kỳ.
+function datKy(a1, b1, a2, b2) { KY[0].tu.value = a1; KY[0].den.value = b1; KY[1].tu.value = a2; KY[1].den.value = b2; ve(); }
+const u = (y, m, d) => { const het = new Date(Date.UTC(y, m + 1, 0)).getUTCDate(); return new Date(Date.UTC(y, m, Math.min(d, het))).toISOString().slice(0, 10); };
+const lui1Nam = s => { const d = new Date(s + "T00:00:00Z"); d.setUTCFullYear(d.getUTCFullYear() - 1); return d.toISOString().slice(0, 10); };
+document.querySelectorAll("[data-nhanh]").forEach(b => b.onclick = () => {
+  const c = new Date(D.ngay_cuoi + "T00:00:00Z"), y = c.getUTCFullYear(), m = c.getUTCMonth(), d = c.getUTCDate();
+  const v = b.dataset.nhanh;
+  if (v === "thang") datKy(u(y, m - 1, 1), u(y, m - 1, d), u(y, m, 1), D.ngay_cuoi);
+  if (v === "quy") { const q = Math.floor(m / 3) * 3; datKy(u(y, q - 3, 1), u(y, q - 3 + (m - q), d), u(y, q, 1), D.ngay_cuoi); }
+  if (v === "nam") datKy(u(y - 1, 0, 1), lui1Nam(D.ngay_cuoi), u(y, 0, 1), D.ngay_cuoi);
+  if (v === "30") { const a = iso(NCUOI - 29); datKy(lui1Nam(a), lui1Nam(D.ngay_cuoi), a, D.ngay_cuoi); }
+});
+$("hat").onchange = $("cungThang").onchange = ve;
+
+// Cỡ chữ, nền, nhớ lựa chọn.
+let fs = +(localStorage.getItem("ssk_fs") || 13);
+const datFs = () => { document.documentElement.style.setProperty("--fs", fs + "px"); localStorage.setItem("ssk_fs", fs); };
+$("nho").onclick = () => { fs = Math.max(11, fs - 1); datFs(); ve(); };
+$("to").onclick = () => { fs = Math.min(18, fs + 1); datFs(); ve(); };
+const datNen = n => { document.documentElement.dataset.nen = n; $("doiNen").textContent = n === "toi" ? "Sáng" : "Tối"; localStorage.setItem("ssk_nen", n); };
+$("doiNen").onclick = () => datNen(document.documentElement.dataset.nen === "toi" ? "sang" : "toi");
+function luu() { localStorage.setItem("ssk_ky", JSON.stringify(KY.map(k => [k.tu.value, k.den.value, k.loai.value, k.niche.value, k.sku.value]))); }
+
+KY.forEach(dungThe);
+datFs(); datNen(new URLSearchParams(location.search).get("nen") || localStorage.getItem("ssk_nen") || "sang");
+$("moc").textContent = "Số bán tới hết " + vn(D.ngay_cuoi) + " (giờ Mỹ)";
+$("chan").textContent = "Số cái bán, đã trừ đơn huỷ. Từ " + vn(D.ngay_dau) + " tới " + vn("2026-08-31") + " lấy từ file đơn hàng Amazon (ngày theo giờ Việt Nam); từ " + vn(D.moc_wiko) + " lấy từ Wiko (ngày theo giờ Mỹ). Sáu ngày 01–06/09/2026 có ở cả hai nguồn lệch nhau khoảng 0,7%. Mã relisting và mã đổi brand gộp theo bảng relisting chị gửi ngày 21/09/2026; mã không có trong bảng tính riêng. Dựng lúc " + D.dung_luc + ".";
+let cu = null; try { cu = JSON.parse(localStorage.getItem("ssk_ky")); } catch (e) {}
+if (cu && cu.length === 2) {
+  KY.forEach((k, j) => { const [a, b, l, n, s] = cu[j]; k.tu.value = a; k.den.value = b; k.loai.value = l; napNiche(k); k.niche.value = n; k.sku.value = s; });
+  ve();
+} else document.querySelector('[data-nhanh="thang"]').click();
+let hen; addEventListener("resize", () => { clearTimeout(hen); hen = setTimeout(ve, 150); });
+})();
+</script>
+</body>
+</html>
